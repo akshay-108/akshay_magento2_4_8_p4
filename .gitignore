@@ -1,0 +1,25 @@
+# Magento 2
+/vendor/
+/var/
+/generated/
+/pub/static/
+/pub/media/
+/app/etc/env.php
+
+# Logs & cache
+*.log
+*.cache
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Composer
+composer.phar
+
+# Node
+node_modules/
