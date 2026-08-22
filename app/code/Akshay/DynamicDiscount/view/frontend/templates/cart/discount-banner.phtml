@@ -1,0 +1,30 @@
+<?php
+/**
+ * Copyright © Akshay. All rights reserved.
+ *
+ * @var \Magento\Framework\View\Element\Template $block
+ * @var \Akshay\DynamicDiscount\ViewModel\DiscountBanner $viewModel
+ */
+$viewModel = $block->getData('view_model');
+if (!$viewModel || !$viewModel->isVisible()) {
+    return;
+}
+$percent = (int)$viewModel->getPercent();
+?>
+<div class="akshay-lucky-discount">
+    <div class="message success">
+        <span>
+            <?= $block->escapeHtml(
+                __('You received a lucky %1% discount on your cart. It stays applied until you empty the cart or remove it.', $percent)
+            ) ?>
+        </span>
+        <form action="<?= $block->escapeUrl($viewModel->getRemoveUrl()) ?>"
+              method="post"
+              class="akshay-lucky-discount__remove">
+            <?= $block->getBlockHtml('formkey') ?>
+            <button type="submit" class="action secondary">
+                <span><?= $block->escapeHtml(__('Remove Discount')) ?></span>
+            </button>
+        </form>
+    </div>
+</div>

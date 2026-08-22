@@ -1,0 +1,37 @@
+<?php
+/**
+ * Copyright © Akshay. All rights reserved.
+ *
+ * @var \Magento\Framework\View\Element\Template $block
+ * @var \Akshay\SpecialInstruction\ViewModel\CartInstruction $viewModel
+ */
+$viewModel = $block->getData('view_model');
+$item = $block->getItem();
+if (!$viewModel || !$viewModel->isEnabled() || !$item) {
+    return;
+}
+$itemId = (int)$item->getId();
+$instruction = $viewModel->getInstruction($item);
+$maxLength = $viewModel->getMaxLength();
+?>
+<div class="akshay-special-instruction"
+     data-mage-init='{"Akshay_SpecialInstruction/js/cart-instruction": {
+         "saveUrl": "<?= $block->escapeUrl($viewModel->getSaveUrl()) ?>",
+         "itemId": <?= $itemId ?>
+     }}'>
+    <label class="label" for="special-instruction-<?= $itemId ?>">
+        <span><?= $block->escapeHtml(__('Special Instruction')) ?></span>
+    </label>
+    <textarea id="special-instruction-<?= $itemId ?>"
+              class="input-text"
+              rows="2"
+              maxlength="<?= (int)$maxLength ?>"
+              placeholder="<?= $block->escapeHtmlAttr(__('Add a note for this product (gift wrap, delivery, etc.)')) ?>"
+              data-role="special-instruction"><?= $block->escapeHtml($instruction) ?></textarea>
+    <div class="akshay-special-instruction__actions">
+        <button type="button" class="action secondary" data-role="save-instruction">
+            <span><?= $block->escapeHtml(__('Save Instruction')) ?></span>
+        </button>
+        <span class="akshay-special-instruction__message" data-role="message"></span>
+    </div>
+</div>

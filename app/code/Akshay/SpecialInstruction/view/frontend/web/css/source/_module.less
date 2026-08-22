@@ -1,0 +1,28 @@
+& when (@media-common = true) {
+    .akshay-special-instruction {
+        margin: @indent__s 0 0;
+
+        .label {
+            display: block;
+            font-weight: @font-weight__semibold;
+            margin: 0 0 4px;
+        }
+
+        textarea {
+            width: 100%;
+            max-width: 320px;
+        }
+
+        &__actions {
+            display: flex;
+            align-items: center;
+            gap: @indent__s;
+            margin-top: 6px;
+        }
+
+        &__message {
+            font-size: @font-size__s;
+            color: @color-gray40;
+        }
+    }
+}

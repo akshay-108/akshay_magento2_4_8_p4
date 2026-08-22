@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<page xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:noNamespaceSchemaLocation="urn:magento:framework:View/Layout/etc/page_configuration.xsd">
+    <body>
+        <referenceBlock name="order_items">
+            <arguments>
+                <argument name="columns" xsi:type="array">
+                    <item name="item_note" xsi:type="string" translate="true">Item Note</item>
+                </argument>
+            </arguments>
+            <block class="Akshay\SpecialInstruction\Block\Adminhtml\Order\Item\Note"
+                   name="column_item_note"
+                   template="Akshay_SpecialInstruction::order/item/note.phtml"
+                   group="column"/>
+        </referenceBlock>
+        <referenceBlock name="default_order_items_renderer">
+            <arguments>
+                <argument name="columns" xsi:type="array">
+                    <item name="item_note" xsi:type="string" translate="false">col-item-note</item>
+                </argument>
+            </arguments>
+        </referenceBlock>
+    </body>
+</page>

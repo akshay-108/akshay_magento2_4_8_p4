@@ -1,0 +1,23 @@
+{
+    "quote": {
+        "column": {
+            "dynamic_discount_percent": true,
+            "dynamic_discount_amount": true,
+            "base_dynamic_discount_amount": true
+        }
+    },
+    "quote_address": {
+        "column": {
+            "dynamic_discount_percent": true,
+            "dynamic_discount_amount": true,
+            "base_dynamic_discount_amount": true
+        }
+    },
+    "sales_order": {
+        "column": {
+            "dynamic_discount_percent": true,
+            "dynamic_discount_amount": true,
+            "base_dynamic_discount_amount": true
+        }
+    }
+}

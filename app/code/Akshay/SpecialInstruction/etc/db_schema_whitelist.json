@@ -1,0 +1,12 @@
+{
+    "quote_item": {
+        "column": {
+            "special_instruction": true
+        }
+    },
+    "sales_order_item": {
+        "column": {
+            "special_instruction": true
+        }
+    }
+}

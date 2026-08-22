@@ -1,0 +1,32 @@
+{
+    "quote": {
+        "column": {
+            "platform_fee": true,
+            "base_platform_fee": true
+        }
+    },
+    "quote_address": {
+        "column": {
+            "platform_fee": true,
+            "base_platform_fee": true
+        }
+    },
+    "sales_order": {
+        "column": {
+            "platform_fee": true,
+            "base_platform_fee": true
+        }
+    },
+    "sales_invoice": {
+        "column": {
+            "platform_fee": true,
+            "base_platform_fee": true
+        }
+    },
+    "sales_creditmemo": {
+        "column": {
+            "platform_fee": true,
+            "base_platform_fee": true
+        }
+    }
+}

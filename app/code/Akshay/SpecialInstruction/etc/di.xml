@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:ObjectManager/etc/config.xsd">
+    <preference for="Akshay\SpecialInstruction\Api\SpecialInstructionManagementInterface"
+                type="Akshay\SpecialInstruction\Model\SpecialInstructionManagement"/>
+    <type name="Magento\Quote\Api\CartItemRepositoryInterface">
+        <plugin name="akshay_special_instruction_cart_item"
+                type="Akshay\SpecialInstruction\Plugin\Quote\CartItemRepositoryPlugin"
+                sortOrder="10"/>
+    </type>
+    <type name="Magento\Quote\Model\Quote\Item\ToOrderItem">
+        <plugin name="akshay_special_instruction_to_order_item"
+                type="Akshay\SpecialInstruction\Plugin\Quote\ToOrderItemPlugin"
+                sortOrder="10"/>
+    </type>
+    <type name="Magento\Sales\Api\OrderItemRepositoryInterface">
+        <plugin name="akshay_special_instruction_order_item"
+                type="Akshay\SpecialInstruction\Plugin\Sales\OrderItemRepositoryPlugin"
+                sortOrder="10"/>
+    </type>
+</config>

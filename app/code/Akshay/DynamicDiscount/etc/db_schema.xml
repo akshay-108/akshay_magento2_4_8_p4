@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<schema xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework:Setup/Declaration/Schema/etc/schema.xsd">
+    <table name="quote" resource="checkout">
+        <column xsi:type="smallint" name="dynamic_discount_percent" unsigned="true" nullable="true"
+                comment="Lucky Discount Percent"/>
+        <column xsi:type="decimal" name="dynamic_discount_amount" scale="4" precision="20" unsigned="false"
+                nullable="true" comment="Lucky Discount Amount"/>
+        <column xsi:type="decimal" name="base_dynamic_discount_amount" scale="4" precision="20" unsigned="false"
+                nullable="true" comment="Base Lucky Discount Amount"/>
+    </table>
+    <table name="quote_address" resource="checkout">
+        <column xsi:type="smallint" name="dynamic_discount_percent" unsigned="true" nullable="true"
+                comment="Lucky Discount Percent"/>
+        <column xsi:type="decimal" name="dynamic_discount_amount" scale="4" precision="20" unsigned="false"
+                nullable="true" comment="Lucky Discount Amount"/>
+        <column xsi:type="decimal" name="base_dynamic_discount_amount" scale="4" precision="20" unsigned="false"
+                nullable="true" comment="Base Lucky Discount Amount"/>
+    </table>
+    <table name="sales_order" resource="sales">
+        <column xsi:type="smallint" name="dynamic_discount_percent" unsigned="true" nullable="true"
+                comment="Lucky Discount Percent"/>
+        <column xsi:type="decimal" name="dynamic_discount_amount" scale="4" precision="20" unsigned="false"
+                nullable="true" comment="Lucky Discount Amount"/>
+        <column xsi:type="decimal" name="base_dynamic_discount_amount" scale="4" precision="20" unsigned="false"
+                nullable="true" comment="Base Lucky Discount Amount"/>
+    </table>
+</schema>

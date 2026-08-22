@@ -1,0 +1,15 @@
+<?php
+/**
+ * Copyright © Akshay. All rights reserved.
+ *
+ * @var \Akshay\SpecialInstruction\Block\Adminhtml\Order\Item\Note $block
+ */
+$instruction = $block->getInstruction();
+?>
+<?php if ($instruction !== ''): ?>
+    <div class="akshay-item-note">
+        <?= $block->escapeHtml($instruction) ?>
+    </div>
+<?php else: ?>
+    <span class="admin__control-fields-note">&ndash;</span>
+<?php endif; ?>
